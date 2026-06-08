@@ -1,0 +1,33 @@
+# ── Secrets / environnement ──────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+!*.example
+
+# ── Base de données locale (cluster jetable de dev) ──────────────────────────
+.pgdata/
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Node / frontend ──────────────────────────────────────────────────────────
+node_modules/
+dist/
+build/
+npm-debug.log*
+yarn-error.log*
+
+# ── OS / IDE ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

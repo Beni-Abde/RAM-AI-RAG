@@ -1,0 +1,51 @@
+# ============================================================================
+#  Stack complète : PostgreSQL (pgvector) + backend FastAPI (RAG) + frontend
+#  Démarrage :  cp .env.example .env  &&  docker compose up --build
+#  Puis (une fois) ingestion RAG :  docker compose exec backend python -m rag.ingest
+# ============================================================================
+
+services:
+  # ── Base de données vectorielle ────────────────────────────────────────────
+  db:
+    image: pgvector/pgvector:pg15
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_DB: ${POSTGRES_DB:-ramai}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # Schémas appliqués automatiquement au tout premier démarrage de la base.
+      - ./backend/rag/setup_rag.sql:/docker-entrypoint-initdb.d/01_setup_rag.sql:ro
+      - ./backend/schema.sql:/docker-entrypoint-initdb.d/02_schema.sql:ro
+
+  # ── Backend : API + pipeline RAG ───────────────────────────────────────────
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    depends_on:
+      - db
+    env_file:
+      - ./.env
+    environment:
+      # Surcharge l'host de la DB pour pointer vers le service `db`.
+      DATABASE_URL: postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-postgres}@db:5432/${POSTGRES_DB:-ramai}
+    ports:
+      - "5001:5001"
+
+  # ── Frontend : SPA React (vitrine de démo) ─────────────────────────────────
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    environment:
+      # Le proxy Vite renvoie /api vers le backend (server-to-server, pas de CORS).
+      VITE_PROXY_TARGET: http://backend:5001
+    ports:
+      - "5173:5173"
+
+volumes:
+  pgdata:

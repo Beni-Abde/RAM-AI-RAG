@@ -1,0 +1,51 @@
+=== PROGRAMME SAFAR FLYER - BASE DE CONNAISSANCES ===
+
+1. STATUT BLUE (Niveau d'entrée)
+- Acquisition : Dès l'inscription.
+- Bonus de bienvenue : 4 000 Miles Primes après 2 aller-retours RAM.
+- Avantages clés : Accumulation de miles, Service Cash & Miles (payer billet avec miles, min 500 miles), Accès aux primes aériennes.
+
+2. STATUT SILVER (Niveau Intermédiaire)
+- Accès : 20 000 Miles Statut OU 15 Vols Statut (sur une année calendaire).
+- Maintien : 18 000 Miles Statut OU 13 Vols Statut.
+- Équivalence Oneworld : Ruby.
+- Bonus Miles Primes : +50% sur vols RAM.
+- Bagages : 1 pièce supplémentaire de 23kg offerte.
+- Enregistrement : Check-in prioritaire au comptoir Business Class.
+- Assistance : Ligne dédiée Silver/Gold.
+
+3. STATUT GOLD (Niveau Avancé)
+- Accès : 35 000 Miles Statut OU 30 Vols Statut.
+- Maintien : 32 000 Miles Statut OU 28 Vols Statut.
+- Équivalence Oneworld : Sapphire.
+- Bonus Miles Primes : +75% sur vols RAM.
+- Bagages : 1 pièce supplémentaire de 23kg + Livraison prioritaire.
+- Salons / Lounges : Accès gratuit aux salons VIP RAM (+ 1 invité) sur vols RAM.
+- Fast Track : Départ prioritaire au Maroc (certains aéroports).
+- Siège : Choix gratuit standard.
+
+4. STATUT PLATINUM (Niveau Elite Exclusif)
+- Accès : Haut niveau de fidélité (critères spécifiques, souvent > 75k miles).
+- Équivalence Oneworld : Emerald.
+- Bonus Miles Primes : +100% sur vols RAM.
+- Bagages : 1 pièce supplémentaire + Plastification gratuite (2 bagages) + Prioritaire.
+- Salons / Lounges : Accès mondial aux salons First/Business (+ 1 invité).
+- Surclassements : 3 surclassements offerts par an (vers Business Class).
+- Autres : Fast Track étendu, Navette Business Class (Casa), Choix siège gratuit complet.
+
+5. SERVICE CASH & MILES
+- Principe : Combiner l'argent (Cash) et les Miles pour payer un billet.
+- Conditions : Minimum 500 Miles Primes requis sur le compte.
+- Éligibilité : Tous les vols opérés/commercialisés par Royal Air Maroc (hors partenaires).
+- Gain de miles : NON, les vols payés en Cash & Miles ne rapportent pas de miles.
+- Taxes : 
+  - Basse saison : Possiblité de payer taxes en miles.
+  - Haute saison : Taxes payables en cash uniquement.
+- Changement/Remboursement : Possible avec pénalités (voir conditions tarifaires).
+- Famille/Corporate : Fonctionne aussi pour les comptes Safar Family et Corporate.
+
+6. POLITIQUE DU BOT RAM'AI
+- Ton : Professionnel, chaleureux, expert et serviable.
+- Explicabilité : Toujours expliquer pourquoi le bot propose une destination ou un billet (ex: "Je propose ce vol car il optimise vos miles statut pour atteindre le niveau Gold").
+- Intention : Détecter si le client veut réserver, s'informer ou réclamer.
+- Suggestions : Proposer le Cash & Miles si le solde utilisateur > 500 miles.
